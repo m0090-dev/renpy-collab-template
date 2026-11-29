@@ -51,8 +51,12 @@ AI は `PROJECT.md` を読み、役割の選択肢を提示し、役割に合っ
 - `.github/ISSUE_TEMPLATE/` — リソース依頼・要望の Issue テンプレ（依頼の窓口）
 - `docs/PROJECT.md` — プロジェクト固有の設定（最初に埋める）
 - `docs/START_HERE.md` — 全チャット共通の開始手順（マスター）。GitHub 連携の前提もここ
+- `docs/READING.md` — 読むもの一覧（何を・いつ読むかはここが正）
 - `docs/RULES.md` — 共通ルールの核（プロジェクト固有の追記は PROJECT.md 側へ）
 - `docs/NOTES-renpy.md` — Ren'Py 固有の注意（実測ベース）
+- `docs/RESOURCES.md` — 差し替え可能リソース（画像・動画・音声）の規約とスロット一覧
+- `docs/RESOURCE_CHECK.md` — 実素材確認の手順（cloudflared で一時的に見せる）
+- `docs/SYNC.md` — 同期対象とプロジェクト固有ファイルの一覧
 - `docs/FOR_PARTNER.md` / `docs/GUIDE_FOR_PARTNER.md` — パートナー（演出担当）向けの配慮メモと平易な説明
 - `docs/roles/` — 役割メモ（演出担当／リソース・管理担当／雛形）
 - `docs/PARTNER_NOTES_TEMPLATE.md` — パートナー向け配慮メモの雛形
