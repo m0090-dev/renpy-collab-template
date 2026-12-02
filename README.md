@@ -17,6 +17,8 @@ Ren'Py の雛形・公開ワークフロー・共同作業の文書が、最初�
    （ファイルだけがコピーされ、履歴は引き継がれない）。
 2. `docs/PROJECT.md` を埋める（プロジェクト名、役割分担、公開 URL）。
    ここが唯一の「プロジェクト固有の入口」で、他の文書はここを参照する。
+   全部を最初に埋める必要はない。リポジトリから分かる項目は、初回作業時に
+   AI が作業ブランチ上で追記する（手順は `docs/START_HERE.md`）。
 3. リポの Settings を2か所だけ設定する:
    - Pages → Build and deployment → Source を「Deploy from a branch」にし、
      ブランチは `gh-pages`、フォルダは `/ (root)` を選ぶ
